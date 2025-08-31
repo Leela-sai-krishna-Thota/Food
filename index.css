@@ -1,0 +1,344 @@
+
+body{
+    margin:0 ;
+    padding: 0;
+    overflow-x: hidden;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 150px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.header{
+    height: 150px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    position: fixed;
+    background-color: white;
+    z-index: 1000;
+}
+#sai{
+    height: 120px;
+    width: 130px;
+    padding-left: 50px;
+    padding-top:20px;
+    border-radius: 5%;
+}
+
+ul{
+    display: flex;
+    flex-wrap: wrap;
+    list-style-type: none;
+     gap:20px;
+     justify-content: space-around;
+    padding-top: 60px;
+    font-size: 35px;
+    padding-right: 70px;
+
+}
+
+.content{
+    height: 900px;
+    width: 100vw;
+    background-image: url(/images/pexels-eva-bronzini-5741508.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    align-items: center;
+    padding-top: 300px;
+    padding-left: 750px;
+    
+}
+#m2{
+    color: white;
+    font-weight: bolder;
+    font-size: 85px;
+    font-family: sans-serif;
+}
+#m3{
+    padding-left: 250px;
+    color: white;
+    font-size: 60px;
+
+
+
+}
+#m4{
+    margin-left: 200px;
+    background-color: #c3a700;
+    color: white;
+    height: 90px;
+    width: 250px;
+    border-radius: 15px;
+    border: none;
+    font-size: 30px;
+            transition: transform 1s;
+
+}
+#m4:hover{
+     transform: scale(1.1);
+    z-index: 2;
+}
+#m5:hover{
+     transform: scale(1.1);
+    z-index: 2;
+}
+
+#m5{
+    color: #c3a700;
+    height: 90px;
+    width: 250px;
+    border-radius: 15px;
+    border: 2px solid #c3a700;
+    font-size: 30px;
+    background-color: transparent;
+    transition: transform 1s;
+
+
+}
+   
+
+.s2{
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+    margin-top: 80px;
+    padding-left: 100px;
+}
+#k2{
+        transition: transform 1s;
+        border-radius: 20px;
+}
+#k2:hover{
+    transform: scale(1.1);
+    z-index: 2;
+}
+#s3{
+    font-size: 50px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#s4{
+    font-size: 40px;
+    font-weight: lighter;
+}
+.s5{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+#k1{
+    height:450px;
+    width: 750px;
+    
+    
+}
+#k3{
+    font-size: 35px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#k4{
+    text-align: center;
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#s7{
+     margin-top: 80px;
+     font-size: 50px;
+     padding-left: 6%;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.grid{
+    height: 1200px;
+    width: 100%;  
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 10px;
+    margin-left:30px ;
+    margin-right:10px;
+    
+}
+#s8{
+    
+    height: 460px;
+    width: 450px;
+    border-radius: 30px;
+   text-align: center;
+   transition:transform 1s;
+}
+#s8:hover{
+    transform: scale(0.5);
+    z-index: 2;
+}
+
+#l1{
+    height: 420px;
+    width: 400px;
+    border-radius: 30px; 
+}
+
+#l7{
+    font-size:60px;
+    padding-bottom:20px;
+}
+
+.krish{
+   height: 600px;
+   width: 100%;
+   display: flex;
+
+}
+
+#r1:hover{
+    transform: scale(1.1);
+    z-index: 2;
+}
+#r6:hover{
+    transform: scale(1.1);
+    z-index: 2;   
+}
+
+#r2{
+    height: 600px;
+    width: 1500px;
+    transition: transform 1s;
+    padding-top: 150px;
+    padding-left: 40px;
+}
+
+#r1{
+     height: 600px;
+    width: 1000px;
+    background-image: url("https://www.lalpathlabs.com/blog/wp-content/uploads/2019/01/Fruits-and-Vegetables.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:contain;
+    transition: transform 1s;
+
+}
+
+
+#r5{
+     height: 600px;
+    width: 1000px;
+    background-image: url("https://posbytz.com/wp-content/uploads/2022/02/integrated_with_popular_delivery_partners%E2%80%8B.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:contain;
+    transition: transform 1s;
+}
+#r5:hover{
+    transform: scale(1.1);
+    z-index: 2;
+}
+
+.gift{
+
+    height: 800px;
+   width: 100%;
+   display: flex;
+   background-color: white;
+}
+
+#r6{
+
+     height: 600px;
+    width: 1000px;
+    background-image: url(https://d1tgh8fmlzexmh.cloudfront.net/ccbp-responsive-website/thanking-customers-section-img.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:contain;
+    margin-top: 80px;
+    transition: transform 1s;
+   
+}
+
+
+.follow{
+    height: 300px;
+    width: 100vw;
+    text-align: center;
+    padding-top: 100px;
+    background-color: #fcecae;
+}
+
+.footer{
+    height: 350px;
+    width: 100%;
+    border: 1px solid black;
+    background-color: #0d2436;
+    text-align: center;
+    
+
+}
+
+#l4{
+    font-size: 60px;
+    font-weight: bolder;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#r8{
+    color: white;
+    font-weight: bolder;
+    font-size: 35px;
+}
+
+#r9{
+    color: white;
+    font-weight: lighter;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    word-spacing: 2px;
+    font-size: 20px;
+}
+
+#l5{
+    background-color: #c3a700;
+    color: white;
+    height: 90px;
+    width: 250px;
+    border-radius: 15px;
+    border: none;
+    font-size: 30px;
+    margin-left: 120px;
+    transition: transform 1s;
+    cursor: pointer;
+}
+#l5:hover{
+     transform: scale(1.1);
+    z-index: 2;
+}
+#l6{
+    padding-left: 120px;
+    padding-top: 50px;
+    font-size: 50px;
+    font-weight: bolder;
+font-family: Verdana, Geneva, Tahoma, sans-serif;}
+#l7{
+    padding-left: 120px;
+    font-size: 25px;
+    padding-bottom:20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#l8{
+     padding-left: 0px;
+     text-align: center;
+    font-size: 25px;
+    padding-bottom:20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
